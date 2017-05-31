@@ -1,6 +1,6 @@
 ## Working With Permissions
 
-#### Create Permissions
+#### Create User Permissions
 
 ```js
 const createUsersPermission = new Permission()
