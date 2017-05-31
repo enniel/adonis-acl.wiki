@@ -3,7 +3,7 @@
 ```js
 Route
   .get('/users')
-  .middleware('auth:jwt', 'is:administrator', 'can:read_users')
+  .middleware('auth:jwt', 'is:administrator')
 ```
 
 Or protect using `or` logic.
