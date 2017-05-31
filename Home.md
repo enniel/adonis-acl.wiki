@@ -19,8 +19,5 @@
         * Detach Permissions from User
         * Sync User Permissions
         * Get User Permissions
-    * [Validate Permissions and Roles](https://github.com/enniel/adonis-acl/wiki/Validate-Permissions-and-Roles)
-        * Validate Roles
-        * Validate Permissions
     * Middleware
         * [Protect Routes](https://github.com/enniel/adonis-acl/wiki/Protect-Routes)
