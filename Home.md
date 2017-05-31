@@ -13,12 +13,12 @@
         * Attach Permissions to Role
         * Detach Permissions from Role
         * Sync Role Permissions
+        * Get Role Permissions
     * [Create User Permissions](https://github.com/enniel/adonis-acl/wiki/Create-User-Permissions)
         * Attach Permissions to User
         * Detach Permissions from User
         * Sync User Permissions
-    * [Get Role Permissions](https://github.com/enniel/adonis-acl/wiki/Get-Permissions)
-    * [Get User Permissions](https://github.com/enniel/adonis-acl/wiki/Get-Permissions)
+        * Get User Permissions
     * [Validate Permissions and Roles](https://github.com/enniel/adonis-acl/wiki/Validate-Permissions-and-Roles)
         * Validate Roles
         * Validate Permissions
