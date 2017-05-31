@@ -1,6 +1,6 @@
 * [Home](https://github.com/enniel/adonis-acl/wiki)
 * [Installation](https://github.com/enniel/adonis-acl/wiki/Installation)
 * [Work with Roles](https://github.com/enniel/adonis-acl/wiki/Create-Roles)
-* [Work with Role Permissions](https://github.com/enniel/adonis-acl/wiki/Create-Permissions)
+* [Work with Role Permissions](https://github.com/enniel/adonis-acl/wiki/Create-Role-Permissions)
 * [Work with User Permissions](https://github.com/enniel/adonis-acl/wiki/Create-User-Permissions)
 * [Protect Routes](https://github.com/enniel/adonis-acl/wiki/Protect-Routes)
