@@ -28,14 +28,14 @@ readUsersPermission.description = 'read users permission'
 yield readUsersPermission.save()
 ```
 
-Before, You should do first, use the `HasRole` trait in Your `User` Model.
+Before, You should do first, use the `HasPermission` trait in Your `User` Model.
 
 ```js
 class User extends Model {
   ...
   static get traits () {
     return [
-      'Adonis/Acl/HasRole'
+      'Adonis/Acl/HasPermission'
     ]
   }
   ...
