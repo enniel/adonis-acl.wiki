@@ -28,11 +28,11 @@ readUsersPermission.description = 'read users permission'
 yield readUsersPermission.save()
 ```
 
-#### Attach Permission(s) to Role
+#### Attach Permissions to User
 
 ```js
-const roleAdmin = yield Role.first()
-yield roleAdmin.permissions().attach([
+const user = yield User.find(1)
+yield user.permissions().attach([
   createUsersPermission.id,
   updateUsersPermission.id,
   deleteUsersPermission.is,
@@ -40,11 +40,11 @@ yield roleAdmin.permissions().attach([
 ])
 ```
 
-#### Detach Permission(s) from Role
+#### Detach Permissions from User
 
 ```js
-const roleAdmin = yield Role.first()
-yield roleAdmin.permissions().detach([
+const user = yield User.find(1)
+yield user.permissions().detach([
   createUsersPermission.id,
   updateUsersPermission.id,
   deleteUsersPermission.is,
@@ -52,11 +52,11 @@ yield roleAdmin.permissions().detach([
 ])
 ```
 
-#### Sync Role Permissions
+#### Sync User Permissions
 
 ```js
-const roleAdmin = yield Role.first()
-yield roleAdmin.permissions().sync([
+const user = yield User.find(1)
+yield user.permissions().sync([
   createUsersPermission.id,
   updateUsersPermission.id,
   deleteUsersPermission.is,
@@ -64,10 +64,18 @@ yield roleAdmin.permissions().sync([
 ])
 ```
 
-#### Get Role Permissions
+#### Get User Permissions
 
 Get permissions assigned to a role.
 
 ```js
-yield roleAdmin.getPermissions() // ['administrator']
+const user = yield User.find(1)
+yield user.getPermissions() // ['create_users', 'update_users', 'delete_users', 'read_users']
+```
+
+or
+
+```js
+const user = yield User.find(1)
+yield user.permissions().fetch() // collection of permissions
 ```
