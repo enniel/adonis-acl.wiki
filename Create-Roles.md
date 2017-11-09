@@ -25,7 +25,7 @@ class User extends Model {
   ...
   static get traits () {
     return [
-      'Adonis/Acl/HasRole'
+      '@provider:Adonis/Acl/HasRole'
     ]
   }
   ...
@@ -34,22 +34,15 @@ class User extends Model {
 
 #### Attach Role(s) To User
 ```js
-const user = yield User.find(1)
-yield user.roles().attach([roleAdmin.id, roleModerator.id])
+const user = await User.find(1)
+await user.roles().attach([roleAdmin.id, roleModerator.id])
 ```
 
 #### Detach Role(s) From User
 
 ```js
-const user = yield User.find(1)
-yield user.roles().detach([roleAdmin.id])
-```
-
-#### Sync Role(s) To User
-
-```js
-const user = yield User.find(1)
-yield user.roles().sync([roleAdmin.id, roleModerator.id])
+const user = await User.find(1)
+await user.roles().detach([roleAdmin.id])
 ```
 
 #### Get User Roles
@@ -57,6 +50,6 @@ yield user.roles().sync([roleAdmin.id, roleModerator.id])
 Get roles assigned to a user.
 
 ```js
-const user = yield User.first()
-const roles = yield user.getRoles() // ['administrator', 'moderator']
+const user = await User.first()
+const roles = await user.getRoles() // ['administrator', 'moderator']
 ```
