@@ -11,7 +11,7 @@ or
 $ yarn add adonis-acl
 ```
 
-2. Register ACL providers inside the your bootstrap/app.js file.
+2. Register ACL providers inside the your start/app.js file.
 
 ```js
 const providers = [
@@ -27,7 +27,7 @@ const aceProviders = [
 ]
 ```
 
-3. Setting up aliases inside `bootstrap/app.js` file.
+3. Setting up aliases inside `start/app.js` file.
 
 ```js
 const aliases = {
@@ -45,15 +45,15 @@ class User extends Model {
   ...
   static get traits () {
     return [
-      'Adonis/Acl/HasRole',
-      'Adonis/Acl/HasPermission'
+      '@provider:Adonis/Acl/HasRole',
+      '@provider:Adonis/Acl/HasPermission'
     ]
   }
   ...
 }
 ```
 
-5. Setting up middlewares inside `app/Http/kernel.js` file.
+5. Setting up middlewares inside `start/kernel.js` file.
 
 ```js
 const namedMiddleware = {
