@@ -9,13 +9,13 @@ const roleAdmin = new Role()
 roleAdmin.name = 'Administrator'
 roleAdmin.slug = 'administrator'
 roleAdmin.description = 'manage administration privileges'
-yield roleAdmin.save()
+await roleAdmin.save()
 
 const roleModerator = new Role()
 roleModerator.name = 'Moderator'
 roleModerator.slug = 'moderator'
 roleModerator.description = 'manage moderator privileges'
-yield roleModerator.save()
+await roleModerator.save()
 ```
 
 Before, You should do first, use the `HasRole` trait in Your `User` Model.
