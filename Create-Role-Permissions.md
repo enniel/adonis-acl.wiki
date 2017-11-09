@@ -45,7 +45,7 @@ class User extends Model {
 #### Attach Permissions to Role
 
 ```js
-const roleAdmin = yield Role.find(1)
+const roleAdmin = await Role.find(1)
 await roleAdmin.permissions().attach([
   createUsersPermission.id,
   updateUsersPermission.id,
@@ -57,7 +57,7 @@ await roleAdmin.permissions().attach([
 #### Detach Permissions from Role
 
 ```js
-const roleAdmin = yield Role.find(1)
+const roleAdmin = await Role.find(1)
 await roleAdmin.permissions().detach([
   createUsersPermission.id,
   updateUsersPermission.id,
